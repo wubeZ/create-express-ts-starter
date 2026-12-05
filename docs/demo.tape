@@ -13,7 +13,7 @@ Set Theme "Catppuccin Mocha"
 Set TypingSpeed 45ms
 
 Hide
-Type "rm -rf /tmp/demo && mkdir /tmp/demo && cd /tmp/demo && export PS1='$ ' && clear"
+Type "rm -rf /tmp/demo && mkdir /tmp/demo && cd /tmp/demo && export PS1='$ ' npm_config_yes=true && clear"
 Enter
 Show
 
