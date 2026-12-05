@@ -8,6 +8,11 @@ updates:
       npm-dependencies:
         patterns:
           - '*'
+    # Major versions can drop Node versions the starter supports or break
+    # its tooling, so they are updated by hand.
+    ignore:
+      - dependency-name: '*'
+        update-types: ['version-update:semver-major']
 
   - package-ecosystem: github-actions
     directory: /

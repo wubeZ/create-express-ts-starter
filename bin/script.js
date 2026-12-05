@@ -66,6 +66,7 @@ const main = () => {
   // Remove starter-only files and history
   fs.rmSync(path.join(projectName, '.git'), { recursive: true, force: true })
   fs.rmSync(path.join(projectName, 'bin'), { recursive: true, force: true })
+  fs.rmSync(path.join(projectName, 'docs'), { recursive: true, force: true })
   preparePackageJson(projectName, projectName)
 
   // Start a fresh git repository (husky needs one during npm install)
