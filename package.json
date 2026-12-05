@@ -1,6 +1,6 @@
 {
   "name": "@easy-starters/create-express-ts-starter",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "starter boilerplate with Typescript + Express 5 + Mongoose + MongoDB + Pino + Vitest",
   "bin": "./bin/script.js",
   "files": [
