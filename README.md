@@ -36,6 +36,7 @@ The command clones the starter at the release that matches its version, names th
 | ESLint and Prettier | Flat ESLint config, and Prettier for formatting |
 | Husky and lint-staged | A pre-commit hook lints and formats staged files and runs the tests |
 | GitHub Actions | Lints, builds and tests on Node 22 and 24 on every push and pull request |
+| [dontrun](https://github.com/wubeZ/dontrun) | Flags files a pull request adds that run on their own, such as install scripts, and fails it on critical ones, such as a VS Code task that runs when the folder opens |
 
 Environment variables load with Node's built-in `--env-file`, so there's no `dotenv`.
 

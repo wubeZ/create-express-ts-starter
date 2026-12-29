@@ -1,0 +1,20 @@
+name: dontrun
+
+# Reports files a pull request adds that run on their own, such as npm
+# install scripts, git hooks and editor tasks. The action refuses
+# pull_request_target, so this runs on pull_request only.
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  dontrun:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Scan the pull request with dontrun
+        uses: wubeZ/dontrun@661449d7a1060f7f26158ba3aeafa1968201a134 # v0.9.0
+        with:
+          fail-on: critical
